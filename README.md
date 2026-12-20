@@ -1,5 +1,21 @@
 # NODE-MART Kiosk — a JavaScript testing practice ground
 
+## Identitas Penguji
+
+| Keterangan | Identitas |
+|---|---|
+| Nama Penguji | Didat Akmal Fatron |
+| NIM | 2455011012 |
+| Kelas | TRPL 5A |
+| Program Studi | D-4 Teknologi Rekayasa Perangkat Lunak |
+| Jurusan | Teknik Informatika |
+| Fakultas | Teknik dan Kejuruan |
+| Universitas | Universitas Pendidikan Ganesha |
+| Mata Kuliah | Pengujian Perangkat Lunak |
+
+---
+
+
 A cashier / kiosk app built specifically so you can practice
 **unit testing**, **parametrized testing**, and **edge/boundary testing**
 with [Vitest](https://vitest.dev) (the JS twin of pytest).
